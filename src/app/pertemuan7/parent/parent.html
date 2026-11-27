@@ -1,0 +1,14 @@
+<p>Selamat Datang, {{ title }}</p>
+<app-child
+  [nomorHalaman]="1"
+  photoUrl="https://subali.stikom-bali.ac.id/images/AGS.jpg"
+  (namaEvent)="showTitle($event)"
+/>
+<app-child
+  [nomorHalaman]="2"
+  photoUrl="https://stikom-bali.ac.id/image/logo.png"
+  (namaEvent)="showTitle($event)"
+/>
+<app-child [nomorHalaman]="3" (namaEvent)="showTitle($event)" />
+<app-child [nomorHalaman]="4" (namaEvent)="showTitle($event)" />
+<app-child [nomorHalaman]="5" (namaEvent)="showTitle($event)" />

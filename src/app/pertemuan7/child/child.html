@@ -1,0 +1,7 @@
+<p>No. {{ nomorHalaman }}</p>
+@if (photoUrl) {
+  <img [src]="photoUrl" />
+} @else {
+  <span style="color: #f00">Gambar Tidak Diberikan</span>
+}
+<button (click)="showNama(nomorHalaman.toString())">Show Nama</button>

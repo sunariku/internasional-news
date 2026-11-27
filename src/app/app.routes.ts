@@ -6,6 +6,7 @@ import { NotFound } from './pages/not-found/not-found';
 import { Laptop } from './pages/product/laptop/laptop';
 
 export const routes: Routes = [
+  /*
   {
     path: '',
     redirectTo: 'produk',
@@ -37,4 +38,5 @@ export const routes: Routes = [
     path: '**',
     component: NotFound,
   },
+  */
 ];
